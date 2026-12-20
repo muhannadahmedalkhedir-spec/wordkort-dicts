@@ -1,1 +1,75 @@
 
+{
+  "en": [
+    {
+      "id": "level-a1",
+      "ar": "المستوى A1 — الأكثر شيوعاً (500 كلمة)",
+      "en": "Level A1 — Most Common (500 Words)",
+      "topics": [
+        {
+          "id": "en-a1-verbs",
+          "ar": "أفعال مستوى A1 الشائعة",
+          "en": "A1 Common Verbs",
+          "count": 140,
+          "url": "a1-verbs.json"
+        },
+        {
+          "id": "en-a1-nouns",
+          "ar": "أسماء مستوى A1 الشائعة",
+          "en": "A1 Common Nouns",
+          "count": 180,
+          "url": "a1-nouns.json"
+        },
+        {
+          "id": "en-a1-adjectives",
+          "ar": "صفات مستوى A1 الشائعة",
+          "en": "A1 Common Adjectives",
+          "count": 100,
+          "url": "a1-adjectives.json"
+        },
+        {
+          "id": "en-a1-misc",
+          "ar": "ظروف وحروف جر وأدوات مستوى A1",
+          "en": "A1 Adverbs, Prepositions & Basics",
+          "count": 80,
+          "url": "a1-adverbs-misc.json"
+        }
+      ]
+    },
+    {
+      "id": "level-a2",
+      "ar": "المستوى A2 — الأكثر شيوعاً (500 كلمة)",
+      "en": "Level A2 — Most Common (500 Words)",
+      "topics": [
+        {
+          "id": "en-a2-verbs",
+          "ar": "أفعال مستوى A2 الشائعة",
+          "en": "A2 Common Verbs",
+          "count": 140,
+          "url": "a2-verbs.json"
+        },
+        {
+          "id": "en-a2-nouns",
+          "ar": "أسماء مستوى A2 الشائعة",
+          "en": "A2 Common Nouns",
+          "count": 180,
+          "url": "a2-nouns.json"
+        },
+        {
+          "id": "en-a2-adjectives",
+          "ar": "صفات مستوى A2 الشائعة",
+          "en": "A2 Common Adjectives",
+          "count": 100,
+          "url": "a2-adjectives.json"
+        },
+        {
+          "id": "en-a2-misc",
+          "ar": "ظروف وروابط مستوى A2",
+          "en": "A2 Adverbs & Connectors",
+          "count": 80,
+          "url": "a2-adverbs-misc.json"
+        }
+      ]
+    }
+  ]
+}
