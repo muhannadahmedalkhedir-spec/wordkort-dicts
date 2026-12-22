@@ -2,114 +2,36 @@
   "en": [
     {
       "id": "level-a1",
-      "ar": "المستوى A1 — الأكثر شيوعاً (500 كلمة)",
-      "en": "Level A1 — Most Common (500 Words)",
+      "ar": "المستوى A1 (500 كلمة)",
+      "en": "Level A1 (500 Words)",
       "topics": [
-        {
-          "id": "en-a1-verbs",
-          "ar": "أفعال مستوى A1 الشائعة",
-          "en": "A1 Common Verbs",
-          "count": 140,
-          "url": "a1-verbs.json"
-        },
-        {
-          "id": "en-a1-nouns",
-          "ar": "أسماء مستوى A1 الشائعة",
-          "en": "A1 Common Nouns",
-          "count": 180,
-          "url": "a1-nouns.json"
-        },
-        {
-          "id": "en-a1-adjectives",
-          "ar": "صفات مستوى A1 الشائعة",
-          "en": "A1 Common Adjectives",
-          "count": 100,
-          "url": "a1-adjectives.json"
-        },
-        {
-          "id": "en-a1-misc",
-          "ar": "ظروف وحروف جر وأدوات مستوى A1",
-          "en": "A1 Adverbs, Prepositions & Basics",
-          "count": 80,
-          "url": "a1-adverbs-misc.json"
-        }
+        { "id": "en-a1-verbs", "ar": "أفعال A1", "en": "A1 Verbs", "count": 140, "url": "a1-verbs.json" },
+        { "id": "en-a1-nouns", "ar": "أسماء A1", "en": "A1 Nouns", "count": 180, "url": "a1-nouns.json" },
+        { "id": "en-a1-adjectives", "ar": "صفات A1", "en": "A1 Adjectives", "count": 100, "url": "a1-adjectives.json" },
+        { "id": "en-a1-misc", "ar": "أدوات وظروف A1", "en": "A1 Adverbs & Basics", "count": 80, "url": "a1-adverbs-misc.json" }
       ]
     },
     {
       "id": "level-a2",
-      "ar": "المستوى A2 — الأكثر شيوعاً (500 كلمة)",
-      "en": "Level A2 — Most Common (500 Words)",
+      "ar": "المستوى A2 (500 كلمة)",
+      "en": "Level A2 (500 Words)",
       "topics": [
-        {
-          "id": "en-a2-verbs",
-          "ar": "أفعال مستوى A2 الشائعة",
-          "en": "A2 Common Verbs",
-          "count": 140,
-          "url": "a2-verbs.json"
-        },
-        {
-          "id": "en-a2-nouns",
-          "ar": "أسماء مستوى A2 الشائعة",
-          "en": "A2 Common Nouns",
-          "count": 180,
-          "url": "a2-nouns.json"
-        },
-        {
-          "id": "en-a2-adjectives",
-          "ar": "صفات مستوى A2 الشائعة",
-          "en": "A2 Common Adjectives",
-          "count": 100,
-          "url": "a2-adjectives.json"
-        },
-        {
-          "id": "en-a2-misc",
-          "ar": "ظروف وروابط مستوى A2",
-          "en": "A2 Adverbs & Connectors",
-          "count": 80,
-          "url": "a2-adverbs-misc.json"
-        }
+        { "id": "en-a2-verbs", "ar": "أفعال A2", "en": "A2 Verbs", "count": 140, "url": "a2-verbs.json" },
+        { "id": "en-a2-nouns", "ar": "أسماء A2", "en": "A2 Nouns", "count": 180, "url": "a2-nouns.json" },
+        { "id": "en-a2-adjectives", "ar": "صفات A2", "en": "A2 Adjectives", "count": 100, "url": "a2-adjectives.json" },
+        { "id": "en-a2-misc", "ar": "ظروف وروابط A2", "en": "A2 Adverbs & Connectors", "count": 80, "url": "a2-adverbs-misc.json" }
       ]
     },
     {
       "id": "ielts-toefl",
-      "ar": "تحضير IELTS و TOEFL — مفردات أكاديمية (650 كلمة)",
-      "en": "IELTS & TOEFL Prep — Academic Vocabulary (650 Words)",
+      "ar": "IELTS & TOEFL (650 كلمة)",
+      "en": "IELTS & TOEFL (650 Words)",
       "topics": [
-        {
-          "id": "en-ielts-verbs",
-          "ar": "أفعال أكاديمية أساسية (IELTS & TOEFL)",
-          "en": "Academic Core Verbs",
-          "count": 150,
-          "url": "ielts-academic-verbs.json"
-        },
-        {
-          "id": "en-ielts-connectors",
-          "ar": "روابط وعبارات الكتابة الأكاديمية",
-          "en": "Academic Connectors & Transitions",
-          "count": 100,
-          "url": "ielts-writing-connectors.json"
-        },
-        {
-          "id": "en-ielts-nouns",
-          "ar": "مصطلحات وأسماء القراءة الأكاديمية",
-          "en": "Academic Reading Nouns",
-          "count": 150,
-          "url": "ielts-reading-nouns.json"
-        },
-        {
-          "id": "en-ielts-adj-adv",
-          "ar": "صفات وظروف الوصف الدقيق",
-          "en": "Precision Adjectives & Adverbs",
-          "count": 120,
-          "url": "ielts-adjectives-adverbs.json"
-        },
-        {
-          "id": "en-ielts-topics",
-          "ar": "مفردات مواضيع الاختبار الشائعة",
-          "en": "High-Frequency Exam Topics",
-          "count": 130,
-          "url": "ielts-topics-vocab.json"
-        }
+        { "id": "en-ielts-verbs", "ar": "أفعال أكاديمية", "en": "Academic Verbs", "count": 150, "url": "ielts-academic-verbs.json" },
+        { "id": "en-ielts-connectors", "ar": "روابط الكتابة", "en": "Writing Connectors", "count": 100, "url": "ielts-writing-connectors.json" },
+        { "id": "en-ielts-nouns", "ar": "مصطلحات القراءة", "en": "Reading Nouns", "count": 150, "url": "ielts-reading-nouns.json" },
+        { "id": "en-ielts-adj-adv", "ar": "صفات وظروف دقيقة", "en": "Adjectives & Adverbs", "count": 120, "url": "ielts-adjectives-adverbs.json" },
+        { "id": "en-ielts-topics", "ar": "مواضيع الاختبار", "en": "Exam Topics", "count": 130, "url": "ielts-topics-vocab.json" }
       ]
     }
   ]
