@@ -1,4 +1,3 @@
-
 {
   "en": [
     {
@@ -68,6 +67,48 @@
           "en": "A2 Adverbs & Connectors",
           "count": 80,
           "url": "a2-adverbs-misc.json"
+        }
+      ]
+    },
+    {
+      "id": "ielts-toefl",
+      "ar": "تحضير IELTS و TOEFL — مفردات أكاديمية (650 كلمة)",
+      "en": "IELTS & TOEFL Prep — Academic Vocabulary (650 Words)",
+      "topics": [
+        {
+          "id": "en-ielts-verbs",
+          "ar": "أفعال أكاديمية أساسية (IELTS & TOEFL)",
+          "en": "Academic Core Verbs",
+          "count": 150,
+          "url": "ielts-academic-verbs.json"
+        },
+        {
+          "id": "en-ielts-connectors",
+          "ar": "روابط وعبارات الكتابة الأكاديمية",
+          "en": "Academic Connectors & Transitions",
+          "count": 100,
+          "url": "ielts-writing-connectors.json"
+        },
+        {
+          "id": "en-ielts-nouns",
+          "ar": "مصطلحات وأسماء القراءة الأكاديمية",
+          "en": "Academic Reading Nouns",
+          "count": 150,
+          "url": "ielts-reading-nouns.json"
+        },
+        {
+          "id": "en-ielts-adj-adv",
+          "ar": "صفات وظروف الوصف الدقيق",
+          "en": "Precision Adjectives & Adverbs",
+          "count": 120,
+          "url": "ielts-adjectives-adverbs.json"
+        },
+        {
+          "id": "en-ielts-topics",
+          "ar": "مفردات مواضيع الاختبار الشائعة",
+          "en": "High-Frequency Exam Topics",
+          "count": 130,
+          "url": "ielts-topics-vocab.json"
         }
       ]
     }
